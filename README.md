@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة django_serverside_datatable للغة APL
 
 مكتبة django_serverside_datatable للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_serverside_datatable`.
